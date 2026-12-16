@@ -71,10 +71,6 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vishalPandatt&layout=compact&theme=tokyonight&hide_border=true&v=2" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=vishalPandatt&theme=transparent" />
-</p>
-
 ---
 
 
